@@ -1,6 +1,6 @@
 {
-  "version": "2.1.6",
-  "file": "RV_Lecteur_2.1.6.exe",
-  "sha256": "d506d1389f477d97678e45ca7dccbe29e97608f7778b5d09b3726622f1b1b17a",
-  "notes": "Envoi vers la télé refait comme dans RV Web, fichiers TS acceptés, groupes Google retrouvés."
+  "version": "2.1.7",
+  "file": "RV_Lecteur_2.1.7.exe",
+  "sha256": "18954f5a7126c9d57b299d5a6d2c4325f16d18e672a8fbe3e09183e77956ff26",
+  "notes": "La télé apparaît en haut de la liste ; tous les appareils sont visibles."
 }
