@@ -1,6 +1,6 @@
 {
-  "version": "2.1.5",
-  "file": "RV_Lecteur_2.1.5.exe",
-  "sha256": "0de6faa9a0f1ecfd3b813d8bd248be399184788d27235ac7219d04f675e8867c",
-  "notes": "Meilleure détection des télés, numéro de version, À propos et mise à jour intégrée."
+  "version": "2.1.6",
+  "file": "RV_Lecteur_2.1.6.exe",
+  "sha256": "d506d1389f477d97678e45ca7dccbe29e97608f7778b5d09b3726622f1b1b17a",
+  "notes": "Envoi vers la télé refait comme dans RV Web, fichiers TS acceptés, groupes Google retrouvés."
 }
