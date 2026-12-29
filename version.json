@@ -1,6 +1,6 @@
 {
-  "version": "2.1.9",
-  "file": "RV_Lecteur_2.1.9.exe",
-  "sha256": "5404a82829141489a54cd6cc3b2a68328f0559206ec27a1a6ac012bdf82cecec",
-  "notes": "Nouvelle icône ; « À propos » : fait par Herve.G."
+  "version": "2.2.0",
+  "file": "RV_Lecteur_2.2.0.exe",
+  "sha256": "7074de135a4bc7bb138818b17316c47c6f4ccda2d309fa3c4c83fe4841f81cb7",
+  "notes": "Bouton « À propos » bien visible dans la barre du lecteur."
 }
