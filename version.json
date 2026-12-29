@@ -1,6 +1,6 @@
 {
-  "version": "2.1.7",
-  "file": "RV_Lecteur_2.1.7.exe",
-  "sha256": "18954f5a7126c9d57b299d5a6d2c4325f16d18e672a8fbe3e09183e77956ff26",
-  "notes": "La télé apparaît en haut de la liste ; tous les appareils sont visibles."
+  "version": "2.1.8",
+  "file": "RV_Lecteur_2.1.8.exe",
+  "sha256": "0ad036671bb3d2b392d3c441b0fa767486f6ec9136c7ab8d02a1ccef633c85ff",
+  "notes": "Nouvelle icône RV Lecteur."
 }
