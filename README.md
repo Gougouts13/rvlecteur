@@ -2,9 +2,9 @@
 
 # RV Lecteur
 
-Lecteur vidéo et musique pour Windows, avec envoi Google Cast vers la télé et les enceintes. Fait par Hervé.g.
+Lecteur vidéo et musique pour Windows, avec envoi Google Cast vers la télé et les enceintes. Fait par Herve.G.
 
-**Version actuelle : 2.1.8** ([télécharger](https://github.com/Gougouts13/rvlecteur/raw/main/RV_Lecteur_2.1.8.exe))
+**Version actuelle : 2.1.9** ([télécharger](https://github.com/Gougouts13/rvlecteur/raw/main/RV_Lecteur_2.1.9.exe))
 
 **Mise à jour :** dans RV Lecteur, touche F1, puis « Rechercher une mise à jour ».
 
